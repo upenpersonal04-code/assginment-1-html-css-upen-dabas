@@ -1,0 +1,116 @@
+body{
+  background-image: url(back.jpg);
+ background-size: 2000px 1000px;
+  background-repeat:no-repeat;
+  background-blend-mode: lighten;
+  background-color: rgb(112, 103, 122);
+
+}
+.logo{
+  border-radius: 100px;
+    border-style: dotted;
+    border-color: rgb(39, 3, 36);
+    border-spacing: 5px;
+    width: 90px;
+    background-image: linear-gradient(to right, blue, purple);
+}
+
+
+h1{
+  color: rgb(34, 9, 31);
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+#imgs1,#imgs2,#imgs3,#imgs4{
+    border-radius: 100px;
+    border-style: outset;
+    border-color: rgb(120, 7, 111);
+    border-spacing: 5px;
+    width: 90px;
+    box-shadow: 10px 0px 80px rgb(172, 124, 3);
+    
+}
+.img1,.img2,.img3,.img4{
+  justify-content: center;
+  align-content: center;
+  text-align: center;
+   box-shadow: 10px 0px 60px rgb(210, 170, 6);
+   display:inline-block;
+   background-image: linear-gradient(to right, rgb(57, 22, 185), rgb(204, 204, 255));
+   margin: auto;
+    border-radius: 40px;
+    border-style: outset;
+
+}
+
+.cont{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 40px;
+  margin-top: 50px;
+}
+
+#dhanda1{
+  border:1px solid white;
+  border-style: ridge;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 10px 0px 80px rgb(235, 234, 233);
+
+}
+#sab1{
+ border:1px solid white;
+  border-style: ridge;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 10px 0px 80px rgb(235, 234, 233);
+
+}
+#ava1{
+   border:1px solid white;
+  border-style: ridge;
+  border-radius: 20px;
+  width: 300px;
+  box-shadow: 10px 0px 80px rgb(235, 234, 233);
+
+}
+.dhanda,.sab,.ava{
+border: 1px solid white;
+  border-style: ridge;
+  box-shadow: 10px 5px 80px rgb(237, 237, 235);
+}
+#item11,#item22,#item33,#item44{
+    border-radius: 100px;
+    border-style: outset;
+    border-color: rgb(120, 7, 111);
+    border-spacing: 5px;
+    width: 90px;
+    box-shadow: 10px 0px 80px rgb(172, 124, 3);
+    cursor: pointer;
+    
+}
+.store{
+  display :flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: 200px;
+  margin-top: 50px;
+
+}
+button{
+  size: 50px 20px ;
+  color: rgb(214, 127, 207);
+  background-color: rgb(34, 9, 31);
+  cursor: pointer;
+  transform-style: flat;
+}
